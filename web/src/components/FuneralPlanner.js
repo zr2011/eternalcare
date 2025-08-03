@@ -1,0 +1,1 @@
+// FuneralPlanner component placeholder

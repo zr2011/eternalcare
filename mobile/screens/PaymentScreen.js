@@ -1,0 +1,1 @@
+// PaymentScreen component placeholder
